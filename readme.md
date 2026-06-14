@@ -1,14 +1,26 @@
-# Netflix Data Analysis
+# 🎬 Netflix Data Analysis
 
-## Project Overview
+## 📌 Project Overview
 
-This project explores Netflix's content catalog using Python, Pandas, Matplotlib, and Seaborn.
+This project explores Netflix's content catalog using Data Analysis and Data Visualization techniques to uncover trends in content production, genre distribution, ratings, and global expansion.
 
-The objective is to analyze content trends, understand Netflix's content distribution, and generate business insights through data visualization and exploratory data analysis.
+Using Python, Pandas, Matplotlib, and Seaborn, the dataset was cleaned, analyzed, and transformed into meaningful business insights through Exploratory Data Analysis (EDA).
 
 ---
 
-## Dataset Information
+## 🎯 Objectives
+
+* Analyze Netflix's content library
+* Understand content growth over time
+* Compare Movies vs TV Shows
+* Identify top content-producing countries
+* Explore genre and rating distributions
+* Analyze release year trends
+* Generate business insights from data
+
+---
+
+## 📊 Dataset Information
 
 * Dataset: Netflix Movies and TV Shows
 * Total Records: 8,807
@@ -16,12 +28,14 @@ The objective is to analyze content trends, understand Netflix's content distrib
 
 ### Content Breakdown
 
-* Movies: 6,131
-* TV Shows: 2,676
+| Content Type | Count |
+| ------------ | ----- |
+| Movies       | 6,131 |
+| TV Shows     | 2,676 |
 
 ---
 
-## Technologies Used
+## 🛠️ Technologies Used
 
 * Python
 * Pandas
@@ -32,51 +46,46 @@ The objective is to analyze content trends, understand Netflix's content distrib
 
 ---
 
-## Project Workflow
+## 📈 Key Analyses
 
-1. Data Loading
-2. Data Understanding
-3. Data Cleaning
-4. Feature Engineering
-5. Exploratory Data Analysis
-6. Data Visualization
-7. Business Insights
-8. Conclusions
-
----
-
-## Key Analyses
-
-* Movies vs TV Shows
+* Movies vs TV Shows Analysis
 * Netflix Content Growth Over Time
 * Top Countries Producing Content
 * Top Genres on Netflix
 * Ratings Distribution
-* India vs USA Content Comparison
+* India vs USA Comparison
 * Release Year Trends
 * Director Analysis
 
 ---
 
-## Key Insights
+## 📊 Visualizations
+
+### Netflix Content Growth Over Time
+
+![Content Growth](images/content_growth.png)
+
+### Top Countries Producing Netflix Content
+
+![Top Countries](images/top_countries.png)
+
+### Top Genres on Netflix
+
+![Top Genres](images/top_genres.png)
+
+### Ratings Distribution
+
+![Ratings Distribution](images/ratings_distribution.png)
+
+### India vs USA Comparison
+
+![India vs USA](images/india_vs_usa.png)
+
+---
+
+## 🔍 Key Insights
 
 * Movies significantly outnumber TV Shows on Netflix.
 * Netflix experienced rapid content growth during the 2010s.
-* The United States contributes the largest share of content.
-* India is one of Netflix's strongest international content markets.
-* TV-MA and TV-14 dominate the platform's ratings distribution.
-* A small number of genres account for a large share of Netflix's catalog.
-
----
-
-## Conclusion
-
-Netflix's content strategy reflects strong global expansion, significant investment in original content, and a focus on serving diverse audiences across regions and genres.
-
----
-
-## Author
-
-Riya Sharma
-
-Data Science Portfolio Project
+* The United States contributes the largest share of content on the platform.
+* India
